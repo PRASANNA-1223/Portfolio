@@ -1,0 +1,198 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #E5E7EB;
+    /* This is the property you are using for the background color */
+    background-color: #0f172a; /* Dark blue base */
+    overflow-x: hidden;
+}
+
+
+/* head data */
+
+.head{
+    position: fixed;
+    width: 100%;
+    top:0;
+}
+
+.header{
+    /* position: fixed; */
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    align-items: center; 
+    margin-bottom: 30px;
+    border: solid white 2px;
+}
+
+
+
+.navd a{
+    margin-left: 10px;
+    text-decoration: none;
+    color: white;
+}
+
+.pr{
+    background: linear-gradient(to right, #38bdf8, #a78bfa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hire{
+    border-radius: 3px;
+    padding: 7px 19px 7px 19px;
+    background-color: #40219d;
+}
+
+.hire a{
+     text-decoration: none;
+     color: white;
+}
+
+.navd a:hover{
+    color: #38bdf8;
+}
+
+.hire:hover{
+    opacity: 2;
+}
+
+/* head data */
+
+/* section */
+.name{
+    font-size: 70px;
+   
+    max-width: max-content;
+    margin: auto;
+    padding: 40px;
+}
+
+#Prasanna{
+    display: grid;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: auto;
+    margin-top: 200px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    
+}
+
+.buttons div a{
+    text-decoration: none;
+}
+
+.buttons div a {
+    color: white;
+}
+
+#view{
+    border-radius: 3px;
+    padding: 10px;
+    background-color: #4f46e5;
+}
+
+#get{
+    border-radius: 3px;
+    padding: 10px;
+    background-color: #374151; /* Dark gray */
+    color: #D1D5DB;
+}
+
+#About_Me{
+    /* border: solid 2px white; */
+    width: 500px;
+    height: 300px;
+    margin: auto;
+    margin-top: 300px;
+    margin-bottom: 300px;
+}
+
+.about_me{
+    padding: 40px;
+    background-color: rgba(31, 41, 55, 0.5);
+    border: 3px solid rgba(255, 255, 255, 0.1); 
+}
+
+
+.project{
+    /* border: solid 2px; */
+    display: flex;
+    height: max-content;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.center-title {
+    text-align: center;
+    color: white;
+    border: 2px solid white;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.pro{
+    height: 300px;
+    width: 250px;
+    border: solid 2px;
+    border-radius: 20px;
+    margin: 15px;
+    margin-top:90px ;
+    display: grid;
+    text-align: center;
+    /* align-items: center; */
+}
+
+.project h1 {
+    text-align: center;
+}
+
+
+#Skill{
+    margin-top: 300px;
+    margin-bottom: 300px;
+}
+
+.skills nav{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.skills nav h4{
+    width: 70px;
+    padding: 15px ;
+    border:  2px white;
+    border-radius: 20px;
+    background-color: #374151; /* Dark gray */
+    color: #D1D5DB;
+}
+
+.skills nav h4:hover{
+    background-color: #4f46e5; /* Primary indigo */
+    color: #ffffff; 
+}
+/* section */
+
+/* footer */
+.email{
+    text-decoration: none;
+      width: 70px;
+    padding: 15px ;
+    border:  2px white;
+    border-radius: 20px;
+    background-color: #374151; /* Dark gray */
+    color: #D1D5DB;
+}
+
+.email:hover{
+background-color: #4f46e5; /* Primary indigo */
+    color: #ffffff; 
+}
+
+/* footer */
