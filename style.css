@@ -21,7 +21,7 @@ body {
     justify-content: space-between;
     padding: 15px;
     align-items: center; 
-    margin-bottom: 30px;
+    margin-bottom: 70px;
     border: solid white 2px;
 }
 
@@ -31,6 +31,7 @@ body {
     margin-left: 10px;
     text-decoration: none;
     color: white;
+    margin-bottom: 40px;
 }
 
 .pr{
@@ -61,6 +62,12 @@ body {
 /* head data */
 
 /* section */
+
+#Prasanna{
+    padding-top: 150px;
+}
+
+
 .name{
     font-size: 70px;
    
@@ -112,12 +119,17 @@ body {
     margin: auto;
     margin-top: 300px;
     margin-bottom: 300px;
+    padding-top: 150px;
 }
 
 .about_me{
     padding: 40px;
     background-color: rgba(31, 41, 55, 0.5);
     border: 3px solid rgba(255, 255, 255, 0.1); 
+}
+
+#Project{
+    padding-top:150px ;
 }
 
 
@@ -157,6 +169,8 @@ body {
 #Skill{
     margin-top: 300px;
     margin-bottom: 300px;
+    padding-top: 150px;
+    padding-bottom: 100px;
 }
 
 .skills nav{
@@ -180,6 +194,12 @@ body {
 /* section */
 
 /* footer */
+
+#Email{
+    position: relative;
+    padding-top: 70px;
+}
+
 .email{
     text-decoration: none;
       width: 70px;
