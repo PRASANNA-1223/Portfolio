@@ -56,7 +56,9 @@ body {
 }
 
 .hire:hover{
-    opacity: 2;
+    position: relative;
+    box-shadow: inset 1px 2px 20px white;
+    top: 3px;
 }
 
 /* head data */
@@ -70,7 +72,6 @@ body {
 
 .name{
     font-size: 70px;
-   
     max-width: max-content;
     margin: auto;
     padding: 40px;
@@ -88,7 +89,6 @@ body {
     display: flex;
     justify-content: space-evenly;
     padding: 10px;
-    
 }
 
 .buttons div a{
@@ -103,6 +103,18 @@ body {
     border-radius: 3px;
     padding: 10px;
     background-color: #4f46e5;
+}
+
+#view:hover{
+    position: relative;
+    box-shadow: inset 1px 2px 20px white;
+    top: 3px;
+}
+
+#get:hover{
+    position: relative;
+    box-shadow: inset 1px 2px 20px white;
+    top: 3px;
 }
 
 #get{
@@ -161,6 +173,13 @@ body {
     /* align-items: center; */
 }
 
+.pro:hover{
+    position: relative;
+    bottom: 4px;
+    box-shadow: inset 1px 2px 20px white;
+}
+
+
 .project h1 {
     text-align: center;
 }
@@ -190,6 +209,9 @@ body {
 .skills nav h4:hover{
     background-color: #4f46e5; /* Primary indigo */
     color: #ffffff; 
+    position: relative;
+    box-shadow: inset 1px 2px 20px white;
+    top: 3px;
 }
 /* section */
 
@@ -213,6 +235,9 @@ body {
 .email:hover{
 background-color: #4f46e5; /* Primary indigo */
     color: #ffffff; 
+    position: relative;
+    box-shadow: inset 1px 2px 20px white;
+    top: 3px;
 }
 
 /* footer */
